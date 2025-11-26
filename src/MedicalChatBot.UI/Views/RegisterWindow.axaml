@@ -1,0 +1,137 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:MedicalChatBot.UI.ViewModels"
+        x:Class="MedicalChatBot.UI.Views.RegisterWindow"
+        x:DataType="vm:RegisterViewModel"
+        Title="REMEDY AI - Register"
+        Width="450"
+        Height="650"
+        WindowStartupLocation="CenterScreen"
+        CanResize="False">
+
+    <Design.DataContext>
+        <vm:RegisterViewModel />
+    </Design.DataContext>
+
+    <ScrollViewer>
+        <Grid Margin="40">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <!-- Header -->
+            <StackPanel Grid.Row="0" HorizontalAlignment="Center" Margin="0,0,0,40">
+                <TextBlock Text="REMEDY AI" 
+                           FontSize="28" 
+                           FontWeight="Bold" 
+                           HorizontalAlignment="Center"
+                           Foreground="#2563eb" />
+                <TextBlock Text="新規アカウント作成" 
+                           FontSize="16" 
+                           HorizontalAlignment="Center"
+                           Foreground="#64748b"
+                           Margin="0,8,0,0" />
+            </StackPanel>
+
+            <!-- Registration Form -->
+            <StackPanel Grid.Row="1" Spacing="20">
+                <!-- First Name -->
+                <StackPanel>
+                    <TextBlock Text="名" FontWeight="Medium" Margin="0,0,0,8" />
+                    <TextBox Text="{Binding FirstName}" 
+                             Watermark="名を入力してください"
+                             Height="40"
+                             Padding="12,8" />
+                </StackPanel>
+
+                <!-- Last Name -->
+                <StackPanel>
+                    <TextBlock Text="姓" FontWeight="Medium" Margin="0,0,0,8" />
+                    <TextBox Text="{Binding LastName}" 
+                             Watermark="姓を入力してください"
+                             Height="40"
+                             Padding="12,8" />
+                </StackPanel>
+
+                <!-- Department -->
+                <StackPanel>
+                    <TextBlock Text="部署" FontWeight="Medium" Margin="0,0,0,8" />
+                    <TextBox Text="{Binding Department}" 
+                             Watermark="例: 循環器科、救急科、ICU"
+                             Height="40"
+                             Padding="12,8" />
+                </StackPanel>
+
+                <!-- Email -->
+                <StackPanel>
+                    <TextBlock Text="メールアドレス" FontWeight="Medium" Margin="0,0,0,8" />
+                    <TextBox Text="{Binding Email}" 
+                             Watermark="メールアドレスを入力してください"
+                             Height="40"
+                             Padding="12,8" />
+                </StackPanel>
+
+                <!-- Password -->
+                <StackPanel>
+                    <TextBlock Text="パスワード" FontWeight="Medium" Margin="0,0,0,8" />
+                    <TextBox Text="{Binding Password}" 
+                             PasswordChar="*"
+                             Watermark="パスワードを入力してください"
+                             Height="40"
+                             Padding="12,8" />
+                </StackPanel>
+
+                <!-- Confirm Password -->
+                <StackPanel>
+                    <TextBlock Text="パスワード確認" FontWeight="Medium" Margin="0,0,0,8" />
+                    <TextBox Text="{Binding ConfirmPassword}" 
+                             PasswordChar="*"
+                             Watermark="パスワードを再入力してください"
+                             Height="40"
+                             Padding="12,8" />
+                </StackPanel>
+
+                <!-- Error Message -->
+                <TextBlock Text="{Binding ErrorMessage}" 
+                           Foreground="Red" 
+                           TextWrapping="Wrap"
+                           IsVisible="{Binding ErrorMessage, Converter={x:Static ObjectConverters.IsNotNull}}" />
+
+                <!-- Register Button -->
+                <Button Content="アカウント作成" 
+                        Command="{Binding RegisterCommand}"
+                        Height="45"
+                        FontSize="16"
+                        FontWeight="Medium"
+                        Background="#2563eb"
+                        Foreground="White"
+                        CornerRadius="6"
+                        IsEnabled="{Binding !IsLoading}" />
+
+                <!-- Loading Indicator -->
+                <StackPanel Orientation="Horizontal" 
+                            HorizontalAlignment="Center"
+                            IsVisible="{Binding IsLoading}">
+                    <TextBlock Text="アカウント作成中..." 
+                               Foreground="#64748b" />
+                </StackPanel>
+            </StackPanel>
+
+            <!-- Footer -->
+            <StackPanel Grid.Row="2" HorizontalAlignment="Center" Margin="0,40,0,0">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <TextBlock Text="既にアカウントをお持ちの方は " VerticalAlignment="Center" />
+                    <Button Content="ログイン" 
+                            Command="{Binding ShowLoginCommand}"
+                            Background="Transparent"
+                            Foreground="#2563eb"
+                            BorderThickness="0"
+                            Padding="0"
+                            FontWeight="Medium" />
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Window>

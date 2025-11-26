@@ -1,0 +1,130 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:MedicalChatBot.UI.ViewModels"
+        x:Class="MedicalChatBot.UI.Views.LoginWindow"
+        x:DataType="vm:LoginViewModel"
+        Title="REMEDY AI - Login"
+        Width="400"
+        Height="500"
+        WindowStartupLocation="CenterScreen"
+        CanResize="False">
+
+    <Design.DataContext>
+        <vm:LoginViewModel />
+    </Design.DataContext>
+
+    <Grid Margin="40">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0" HorizontalAlignment="Center" Margin="0,0,0,40">
+            <TextBlock Text="REMEDY AI" 
+                       FontSize="28" 
+                       FontWeight="Bold" 
+                       HorizontalAlignment="Center"
+                       Foreground="#2563eb" />
+            <TextBlock Text="病院スタッフログイン" 
+                       FontSize="16" 
+                       HorizontalAlignment="Center"
+                       Foreground="#64748b"
+                       Margin="0,8,0,0" />
+            <TextBlock Text="テスト: admin@samplemedical.com / Admin123!" 
+                       FontSize="12" 
+                       HorizontalAlignment="Center"
+                       Foreground="#10b981"
+                       Margin="0,8,0,0" />
+        </StackPanel>
+
+        <!-- Login Form -->
+        <StackPanel Grid.Row="1" Spacing="20">
+            <!-- Available Users (temporarily hidden) -->
+            <StackPanel IsVisible="False">
+                <TextBlock Text="Available Users (for testing)" FontWeight="Medium" Margin="0,0,0,8" />
+                <Border BorderBrush="#e2e8f0" BorderThickness="1" CornerRadius="6" MaxHeight="120">
+                    <ScrollViewer>
+                        <ItemsControl ItemsSource="{Binding Users}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Padding="8" Margin="2" Background="#f8fafc" CornerRadius="4">
+                                        <StackPanel>
+                                            <TextBlock Text="{Binding Email}" FontWeight="Medium" FontSize="12" />
+                                            <TextBlock Text="{Binding FirstName}" FontSize="10" Foreground="#64748b" />
+                                            <TextBlock Text="{Binding Department}" FontSize="10" Foreground="#64748b" />
+                                        </StackPanel>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+                </Border>
+                <Button Content="Refresh Users" 
+                        Command="{Binding LoadUsersCommand}"
+                        Height="30"
+                        FontSize="12"
+                        Margin="0,4,0,0" />
+            </StackPanel>
+
+            <!-- Email -->
+            <StackPanel>
+                <TextBlock Text="メールアドレス" FontWeight="Medium" Margin="0,0,0,8" />
+                <TextBox Text="{Binding Email}" 
+                         Watermark="メールアドレスを入力してください"
+                         Height="40"
+                         Padding="12,8" />
+            </StackPanel>
+
+            <!-- Password -->
+            <StackPanel>
+                <TextBlock Text="パスワード" FontWeight="Medium" Margin="0,0,0,8" />
+                <TextBox Text="{Binding Password}" 
+                         PasswordChar="*"
+                         Watermark="パスワードを入力してください"
+                         Height="40"
+                         Padding="12,8" />
+            </StackPanel>
+
+            <!-- Error Message -->
+            <TextBlock Text="{Binding ErrorMessage}" 
+                       Foreground="Red" 
+                       TextWrapping="Wrap"
+                       IsVisible="{Binding ErrorMessage, Converter={x:Static ObjectConverters.IsNotNull}}" />
+
+            <!-- Login Button -->
+            <Button Content="ログイン" 
+                    Command="{Binding LoginCommand}"
+                    Height="45"
+                    FontSize="16"
+                    FontWeight="Medium"
+                    Background="#2563eb"
+                    Foreground="White"
+                    CornerRadius="6"
+                    IsEnabled="{Binding !IsLoading}" />
+
+            <!-- Loading Indicator -->
+            <StackPanel Orientation="Horizontal" 
+                        HorizontalAlignment="Center"
+                        IsVisible="{Binding IsLoading}">
+                <TextBlock Text="ログイン中..." 
+                           Foreground="#64748b" />
+            </StackPanel>
+        </StackPanel>
+
+        <!-- Footer -->
+        <StackPanel Grid.Row="2" HorizontalAlignment="Center" Margin="0,40,0,0">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <TextBlock Text="アカウントをお持ちでない方は " VerticalAlignment="Center" />
+                <Button Content="新規登録" 
+                        Command="{Binding ShowRegisterCommand}"
+                        Background="Transparent"
+                        Foreground="#2563eb"
+                        BorderThickness="0"
+                        Padding="0"
+                        FontWeight="Medium" />
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

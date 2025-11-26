@@ -1,0 +1,23 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="MedicalChatBot.UI.Views.MainWindow"
+        Title="REMEDY AI"
+        Width="400"
+        Height="300">
+    
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="20">
+            <TextBlock Text="REMEDY AI" 
+                       HorizontalAlignment="Center" 
+                       FontSize="24" FontWeight="Bold"/>
+            <TextBlock Text="Please login to continue" 
+                       HorizontalAlignment="Center" 
+                       FontSize="14"/>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="10">
+                <Button Name="LoginButton" Content="Login" Click="LoginButton_Click" Classes="accent" Padding="20,8"/>
+                <Button Name="RegisterButton" Content="Register" Click="RegisterButton_Click" Padding="20,8"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+    
+</Window>

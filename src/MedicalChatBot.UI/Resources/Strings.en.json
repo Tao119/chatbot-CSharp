@@ -1,0 +1,68 @@
+{
+  "App": {
+    "Title": "REMEDY AI",
+    "User": "User"
+  },
+  "Common": {
+    "OK": "OK",
+    "Cancel": "Cancel",
+    "Yes": "Yes",
+    "No": "No",
+    "Delete": "Delete",
+    "Rename": "Rename",
+    "Save": "Save"
+  },
+  "Dialog": {
+    "DeleteConfirmTitle": "Confirm Deletion",
+    "DeleteConfirmMessage": "Are you sure you want to delete \"{0}\"?",
+    "RenameTitle": "Rename Room",
+    "RenamePrompt": "Enter new room name:"
+  },
+  "Login": {
+    "Title": "Hospital Staff Login",
+    "Email": "Email",
+    "EmailPlaceholder": "Enter your email address",
+    "Password": "Password",
+    "PasswordPlaceholder": "Enter your password",
+    "LoginButton": "Login",
+    "LoggingIn": "Logging in...",
+    "NoAccount": "Don't have an account?",
+    "RegisterLink": "Register here",
+    "TestAccount": "Test: admin@samplemedical.com / Admin123!"
+  },
+  "Register": {
+    "Title": "Create New Account",
+    "FirstName": "First Name",
+    "FirstNamePlaceholder": "Enter your first name",
+    "LastName": "Last Name",
+    "LastNamePlaceholder": "Enter your last name",
+    "Department": "Department",
+    "DepartmentPlaceholder": "e.g., Cardiology, Emergency, ICU",
+    "Email": "Email",
+    "EmailPlaceholder": "Enter your email address",
+    "Password": "Password",
+    "PasswordPlaceholder": "Enter your password",
+    "ConfirmPassword": "Confirm Password",
+    "ConfirmPasswordPlaceholder": "Confirm your password",
+    "CreateButton": "Create Account",
+    "Creating": "Creating account...",
+    "HaveAccount": "Already have an account?",
+    "LoginLink": "Login here"
+  },
+  "Chat": {
+    "Title": "Chat History",
+    "NewChat": "New Chat",
+    "NewChatTitle": "New Chat",
+    "Subtitle": "Ask medical questions",
+    "MessagePlaceholder": "Type your message here...",
+    "SendButton": "Send",
+    "Sending": "Sending...",
+    "Assistant": "Medical Assistant",
+    "User": "User",
+    "Delete": "Delete",
+    "DeleteTooltip": "Delete chat",
+    "Thinking": "Thinking...",
+    "LanguageSettings": "Language: English",
+    "LanguageSettingsButton": "Language Settings"
+  }
+}

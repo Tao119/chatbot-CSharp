@@ -1,0 +1,68 @@
+{
+  "App": {
+    "Title": "REMEDY AI",
+    "User": "ユーザー"
+  },
+  "Common": {
+    "OK": "OK",
+    "Cancel": "キャンセル",
+    "Yes": "はい",
+    "No": "いいえ",
+    "Delete": "削除",
+    "Rename": "名前を変更",
+    "Save": "保存"
+  },
+  "Dialog": {
+    "DeleteConfirmTitle": "削除の確認",
+    "DeleteConfirmMessage": "「{0}」を削除してもよろしいですか？",
+    "RenameTitle": "ルーム名を変更",
+    "RenamePrompt": "新しいルーム名を入力してください："
+  },
+  "Login": {
+    "Title": "病院スタッフログイン",
+    "Email": "メールアドレス",
+    "EmailPlaceholder": "メールアドレスを入力してください",
+    "Password": "パスワード",
+    "PasswordPlaceholder": "パスワードを入力してください",
+    "LoginButton": "ログイン",
+    "LoggingIn": "ログイン中...",
+    "NoAccount": "アカウントをお持ちでない方は",
+    "RegisterLink": "新規登録",
+    "TestAccount": "テスト: admin@samplemedical.com / Admin123!"
+  },
+  "Register": {
+    "Title": "新規アカウント作成",
+    "FirstName": "名",
+    "FirstNamePlaceholder": "名を入力してください",
+    "LastName": "姓",
+    "LastNamePlaceholder": "姓を入力してください",
+    "Department": "部署",
+    "DepartmentPlaceholder": "例: 循環器科、救急科、ICU",
+    "Email": "メールアドレス",
+    "EmailPlaceholder": "メールアドレスを入力してください",
+    "Password": "パスワード",
+    "PasswordPlaceholder": "パスワードを入力してください",
+    "ConfirmPassword": "パスワード確認",
+    "ConfirmPasswordPlaceholder": "パスワードを再入力してください",
+    "CreateButton": "アカウント作成",
+    "Creating": "アカウント作成中...",
+    "HaveAccount": "既にアカウントをお持ちの方は",
+    "LoginLink": "ログイン"
+  },
+  "Chat": {
+    "Title": "チャット履歴",
+    "NewChat": "新しいチャット",
+    "NewChatTitle": "新しいチャット",
+    "Subtitle": "医療に関する質問にお答えします",
+    "MessagePlaceholder": "メッセージを入力してください...",
+    "SendButton": "送信",
+    "Sending": "送信中...",
+    "Assistant": "医療アシスタント",
+    "User": "ユーザー",
+    "Delete": "削除",
+    "DeleteTooltip": "チャットを削除",
+    "Thinking": "考え中...",
+    "LanguageSettings": "言語設定: 日本語",
+    "LanguageSettingsButton": "言語設定"
+  }
+}
