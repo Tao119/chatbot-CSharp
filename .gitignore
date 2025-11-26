@@ -440,10 +440,10 @@ publish/
 
 # Internal test packages (contains API keys)
 internal-package/
-REMEDY-AI-Internal-Test.tar.gz
-REMEDY-AI.app/
-REMEDY-AI-Internal-Test.dmg
-REMEDY-AI.zip
+CHATBOT-AI-Internal-Test.tar.gz
+CHATBOT-AI.app/
+CHATBOT-AI-Internal-Test.dmg
+CHATBOT-AI.zip
 dmg-temp/
 build-temp/
 

@@ -3,7 +3,7 @@
         xmlns:vm="using:MedicalChatBot.UI.ViewModels"
         x:Class="MedicalChatBot.UI.Views.RegisterWindow"
         x:DataType="vm:RegisterViewModel"
-        Title="REMEDY AI - Register"
+        Title="CHATBOT AI - Register"
         Width="450"
         Height="650"
         WindowStartupLocation="CenterScreen"
@@ -23,7 +23,7 @@
 
             <!-- Header -->
             <StackPanel Grid.Row="0" HorizontalAlignment="Center" Margin="0,0,0,40">
-                <TextBlock Text="REMEDY AI" 
+                <TextBlock Text="CHATBOT AI" 
                            FontSize="28" 
                            FontWeight="Bold" 
                            HorizontalAlignment="Center"

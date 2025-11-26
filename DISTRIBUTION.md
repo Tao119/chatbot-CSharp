@@ -1,13 +1,13 @@
-# REMEDY AI - 配布ガイド
+# CHATBOT AI - 配布ガイド
 
 ## 配布パッケージ
 
 以下のプラットフォーム用のパッケージが用意されています：
 
-- `REMEDY-AI-macOS-arm64.tar.gz` (54MB) - macOS Apple Silicon (M1/M2/M3)
-- `REMEDY-AI-macOS-x64.tar.gz` (55MB) - macOS Intel
-- `REMEDY-AI-Windows-x64.tar.gz` (53MB) - Windows 10/11 (64bit)
-- `REMEDY-AI-Linux-x64.tar.gz` (51MB) - Linux (64bit)
+- `CHATBOT-AI-macOS-arm64.tar.gz` (54MB) - macOS Apple Silicon (M1/M2/M3)
+- `CHATBOT-AI-macOS-x64.tar.gz` (55MB) - macOS Intel
+- `CHATBOT-AI-Windows-x64.tar.gz` (53MB) - Windows 10/11 (64bit)
+- `CHATBOT-AI-Linux-x64.tar.gz` (51MB) - Linux (64bit)
 
 ## 配布方法
 
@@ -15,7 +15,7 @@
 
 1. GitHub リポジトリで新しい Release を作成
 2. タグ名: `v1.0.0`
-3. リリースタイトル: `REMEDY AI v1.0.0`
+3. リリースタイトル: `CHATBOT AI v1.0.0`
 4. 4 つのアーカイブファイルをアップロード
 5. リリースノートを記載
 
@@ -63,7 +63,7 @@ xattr -cr MedicalChatBot.UI
 1. アーカイブをダウンロード
 2. ターミナルで解凍:
    ```bash
-   tar -xzf REMEDY-AI-Linux-x64.tar.gz
+   tar -xzf CHATBOT-AI-Linux-x64.tar.gz
    cd linux-x64
    ```
 3. `appsettings.json.example`を`appsettings.json`にコピー

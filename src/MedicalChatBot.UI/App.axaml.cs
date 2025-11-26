@@ -106,7 +106,7 @@ public partial class App : Avalonia.Application
                     
                     var loginWindow = new LoginWindow(loginViewModel)
                     {
-                        Title = "REMEDY AI - Login",
+                        Title = "CHATBOT AI - Login",
                         Width = 450,
                         Height = 700
                     };
@@ -119,7 +119,7 @@ public partial class App : Avalonia.Application
                     // Fallback to simple LoginWindow
                     var loginWindow = new LoginWindow()
                     {
-                        Title = "REMEDY AI - Login (Fallback)",
+                        Title = "CHATBOT AI - Login (Fallback)",
                         Width = 450,
                         Height = 700
                     };
